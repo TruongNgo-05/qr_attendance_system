@@ -1,0 +1,21 @@
+.coffee-qr-print { display: none; }
+@media print {
+  @page { size: A4 portrait; margin: 18mm; }
+  body:has(> .coffee-qr-print) { margin: 0 !important; background: white !important; }
+  body:has(> .coffee-qr-print) > :not(.coffee-qr-print) { display: none !important; }
+  body > .coffee-qr-print {
+    display: block !important;
+    width: 100%;
+    padding-top: 12mm;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #111 !important;
+    background: #fff !important;
+    break-inside: avoid;
+  }
+  .coffee-qr-print-brand { font-size: 16pt; font-weight: bold; margin: 0 0 8mm; }
+  .coffee-qr-print h1 { font-size: 22pt; margin: 0 0 10mm; }
+  .coffee-qr-print svg { display: block; width: 125mm; height: 125mm; max-width: 100%; margin: 0 auto 8mm; }
+  .coffee-qr-print h2 { font-size: 17pt; margin: 0 0 6mm; }
+  .coffee-qr-print p { font-size: 12pt; line-height: 1.6; }
+}

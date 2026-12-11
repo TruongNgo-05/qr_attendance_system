@@ -1,0 +1,16 @@
+# Copy as application-local.yml, edit locally, never commit secrets.
+spring:
+  datasource:
+    username: root
+    password: YOUR_MYSQL_PASSWORD
+  mail:
+    username: your-email@gmail.com
+    password: YOUR_GMAIL_APP_PASSWORD
+jwt:
+  secret: REPLACE_WITH_RANDOM_JWT_SECRET_32_BYTES_MINIMUM
+qr:
+  secret: REPLACE_WITH_DIFFERENT_RANDOM_QR_SECRET_32_BYTES_MINIMUM
+coffee:
+  otp-pepper: REPLACE_WITH_DIFFERENT_RANDOM_OTP_PEPPER_32_BYTES_MINIMUM
+  dev-otp: true # ONLY local testing. false sends real email.
+  mail-from: your-email@gmail.com

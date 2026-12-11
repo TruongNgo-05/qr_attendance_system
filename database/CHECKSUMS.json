@@ -1,0 +1,43 @@
+{
+  "release": "2026.11.17",
+  "V1": {
+    "file": "V1__init_schema.sql",
+    "flyway_crc32": -579443747,
+    "sha256": "8771cff2ac2a7961aa9475bc8ac068812b26aece2457fa8e6fb97d622ec1d33d"
+  },
+  "V2": {
+    "file": "V2__otp_payroll_workflow.sql",
+    "flyway_crc32": 998611841,
+    "sha256": "9d8eb4025f528b86fdf20552988b80975323d88793476191c88c7f788d99f421"
+  },
+  "V3": {
+    "file": "V3__fixed_shop_qr.sql",
+    "flyway_crc32": 1553835181,
+    "sha256": "a92af7504d49049343d1214d28cb8ffbffb9f460cb3c18c73b1401a254d0570b"
+  },
+  "V4": {
+    "file": "V4__admin_employee_roles.sql",
+    "flyway_crc32": -1827773207,
+    "sha256": "3b876a53cf10178fc696504fed0fd6ef5e3fb30bc79149e33836590cc7c37b49"
+  },
+  "V5": {
+    "file": "V5__partial_shift_handover.sql",
+    "flyway_crc32": 419465636,
+    "sha256": "f8f201afef88f32bab61f3c0a953f68d733fb231a28ec947ab1e3ef380669802"
+  },
+  "V6": {
+    "file": "V6__peer_request_workflow.sql",
+    "flyway_crc32": 1852159272,
+    "sha256": "66f794a1b2ba2240606c66d0f8b1d144cd79ee8defae155204aac04f7b135f60"
+  },
+  "V7": {
+    "file": "V7__account_deletion_and_shop_location.sql",
+    "flyway_crc32": -1841409605,
+    "sha256": "63199a64fadf18a9cbee516bbce8b41f6ba2257ab6595a305c9cbfe2c2f15c63"
+  },
+  "V8": {
+    "file": "V8__attendance_bonuses.sql",
+    "flyway_crc32": 1143337353,
+    "sha256": "42ed844fc997ca4152b7a2d2b2530762e4b852a3f613ac8c27925fdd6349f4f1"
+  }
+}

@@ -1,0 +1,52 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: coffee-shift
+
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/coffee_shift_db?serverTimezone=Asia/Ho_Chi_Minh&characterEncoding=UTF-8}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:1234}
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    baseline-version: 1
+
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail.smtp.auth: true
+      mail.smtp.starttls.enable: true
+      mail.smtp.connectiontimeout: 10000
+      mail.smtp.timeout: 10000
+      mail.smtp.writetimeout: 10000
+
+jwt:
+  secret: ${JWT_SECRET:CoffeeShift_LocalDemo_2026_AbCdEfGhIjKlMnOpQrStUvWxYz_0123456789_OnlyForDev}
+  expiration-ms: 28800000
+
+qr:
+  secret: ${QR_SECRET:CoffeeShift_QR_LocalDemo_2026_AbCdEfGhIjKlMnOpQrStUvWxYz_0123456789}
+
+coffee:
+  otp-pepper: ${OTP_PEPPER:CoffeeShift_OTP_LocalDemo_2026_AbCdEfGhIjKlMnOpQrStUvWxYz_0123456789}
+  dev-otp: ${DEV_OTP:true}
+  mail-from: ${MAIL_FROM:no-reply@coffeeshop.vn}
+
+app:
+  cors-origins: ${CORS_ORIGINS:http://localhost:5173}
+
+gemini:
+  api-key: ${GEMINI_API_KEY:}
+  model: ${GEMINI_MODEL:gemini-3.8-flash}
